@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to play · Macher</title>
+<meta name="description" content="The rules of Macher, the card edition: the Crisis, your turn, the Rot, the Machers, the Federation and how Kavod is scored. Playtest rules, with a public change log.">
+<meta property="og:title" content="How to play · Macher">
+<meta property="og:image" content="img/cover-art.jpg">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#141D29">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Courier+Prime:ital@0;1&family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <div class="in">
+    <a class="brand" href="index.html"><span class="star"></span>MACHER</a>
+    <div class="links" id="nav-links">
+      <a class="link" href="play.html">Play</a>
+      <a class="link" href="rules.html" aria-current="page">How to play</a>
+      <a class="link" href="cards.html">The cards</a>
+      <a class="link" href="game-nights.html">Game nights</a>
+      <a class="link" href="founding-players.html">Founding Players</a>
+      <a class="link" href="questions.html">Questions</a>
+    </div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <a class="btn teal" href="play.html">Play one Crisis</a>
+  </div>
+</nav>
+
+<main>
+<section class="scene grid page-top">
+  <div class="in">
+    <span class="eyebrow">The living rulebook</span>
+    <h1>How to play</h1>
+    <p class="status">Rulebook v5 · Card edition · <b>Playtest</b> · 3 to 5 players · Ages 14+</p>
+    <p class="lede">These are the rules the Founding Players are testing. Numbers will move. Every change is listed at the bottom of this page, with the reason for it.</p>
+    <nav class="toc" aria-label="On this page">
+      <a href="#object">The object</a><a href="#cards">The cards</a><a href="#table">The table</a><a href="#setup">Setup</a><a href="#round">A round</a><a href="#rot">The Rot</a><a href="#machers">Machers</a><a href="#federation">The Federation</a><a href="#scoring">Scoring</a><a href="#rulings">Rulings</a><a href="#modules">Modules</a><a href="#reference">Quick reference</a><a href="#changes">What changed</a>
+    </nav>
+  </div>
+</section>
+
+<div class="scene" style="padding-top:0">
+<div class="in rules">
+
+<section id="object">
+  <h2><small>1</small>The object of the game</h2>
+  <p>You lead a small Jewish advocacy organisation in a big city. You are fighting on two fronts: against rising antisemitism, which the game calls <b>the Rot</b>, and against <b>the Federation</b>, the legacy institution that holds the big money and funds with strings attached.</p>
+  <p>Your organisation is a deck of cards, and you build it as you play: donors, volunteers, programmes, grants and favours. If you can land them, you add the <b>Machers</b>, the big donors everyone is chasing.</p>
+  <p>Each round a Crisis hits the city. The community survives it only if enough players give up cards to answer it. Every card you give is one you don't spend on your own organisation, and the best move for you alone is almost always to let someone else pay. If everyone does that, the Rot spreads, the Machers leave, and the whole table loses.</p>
+  <div class="twocol">
+    <div style="--c:var(--promenade)"><h3>How you win</h3><p>The game ends when the Macher pile runs out. Finish the round. The player with the most <b>Kavod</b> (honour) on the cards they own wins.</p></div>
+    <div style="--c:var(--street)"><h3>How everyone loses</h3><p>Each Outbreak of Rot drives a Macher into the <b>Aliyah row</b>. The moment that row holds as many Machers as there are players, the game ends and nobody wins.</p></div>
+  </div>
+  <p>Kavod comes from three places, and that difference is the point of the game.</p>
+  <div class="rwrap"><table class="rtable">
+    <thead><tr><th>Path</th><th>Kavod is</th><th>Mainly from</th></tr></thead>
+    <tbody>
+      <tr><td>The Sellout</td><td>Bought</td><td>Federation grants and Named Wings</td></tr>
+      <tr><td>The Nachshon</td><td>Earned</td><td>Community Heroes, your Mandate, Nachshon cards</td></tr>
+      <tr><td>The Kingmaker</td><td>Borrowed</td><td>Machers and Kingmaker cards</td></tr>
+    </tbody>
+  </table></div>
+  <p>You are not locked into a path. Most winning decks are a mix.</p>
+  <div class="callout"><b>Fair warning</b>This game is tense and a little mean by design. All promises are non-binding. The frustration is the point; the conversation afterwards is the reward.</div>
+  <p class="tone-note">The Rot stands for real antisemitism, and the game never jokes about it. The satire is aimed at us: how a community responds, competes and takes credit while the threat grows.</p>
+</section>
+
+<section id="cards">
+  <h2><small>2</small>The cards</h2>
+  <p>Every card you can own shows a cost and up to four uses.</p>
+  <div class="rwrap"><table class="rtable">
+    <tbody>
+      <tr><td>Funding</td><td>Spent on your turn to gain new cards.</td></tr>
+      <tr><td>Response</td><td>Counted when the card is committed to a Crisis.</td></tr>
+      <tr><td>Action</td><td>Played on your turn; do what the text says.</td></tr>
+      <tr><td>Kavod</td><td>Points at the end of the game, wherever the card is.</td></tr>
+    </tbody>
+  </table></div>
+  <h3>The one-job rule</h3>
+  <p>Each time a card leaves your hand it does one job. A card committed to a Crisis gives its Response and nothing else. A card played for Funding doesn't also act. When a card says "or", you choose the job as you use it. Kavod isn't a job: it counts at the end however the card was used.</p>
+  <div class="cardrow" style="--cw:190px;justify-content:flex-start;margin:18px 0"><div data-card="small-donor"></div><div data-card="volunteer"></div><div data-card="grant"></div></div>
+  <h3>Restricted funds</h3>
+  <p>Cards marked Restricted can never be committed to a Crisis, not even as a bluff. All Federation cards are Restricted.</p>
+  <h3>What is public</h3>
+  <p>Your deck is private. Community Heroes, Scandals, Machers and Federation cards are gained in public, and if another player asks you must say truthfully how many of each you own. You may not show your hand, reveal committed cards early, or trade cards with anyone.</p>
+  <p><a href="cards.html">See every card in the gallery.</a></p>
+</section>
+
+<section id="table">
+  <h2><small>3</small>The table</h2>
+  <p>The city is six oversized Domain cards in two rows of three. Domains that share an edge are neighbours, which matters only for Outbreaks. A Domain holds up to three Rot cubes.</p>
+  <div class="minimap" aria-label="The six Domains as laid out on the table">
+    <div style="--c:var(--campus)">Campus<small>4 Rot cards</small></div>
+    <div style="--c:var(--media)">Media<small>3 Rot cards</small></div>
+    <div style="--c:var(--politics)">Politics<small>3 Rot cards</small></div>
+    <div style="--c:var(--street)">The Street<small>4 Rot cards</small></div>
+    <div style="--c:var(--promenade)">The Promenade<small>1 Rot card</small></div>
+    <div style="--c:var(--education);color:var(--ink)">Education<small>2 Rot cards</small></div>
+  </div>
+  <p>Campus and The Street are hit most often. The Promenade, the community's safe zone, is hit least, but it touches three other Domains: if it goes, it spreads.</p>
+  <ul class="stars">
+    <li><b>The Macher pile</b> sits face down with its top card face up. Only the top Macher can be recruited.</li>
+    <li><b>The Aliyah row</b> holds the Machers the Rot has driven out.</li>
+    <li><b>The Federation</b> holds the grant piles, the Umbrellas and the Legacy Society: Machers it absorbed because nobody recruited them.</li>
+    <li><b>The supply</b> holds Small Donors, Volunteers, the Legacy row, seven Opportunity piles, and the Community Hero and Scandal piles.</li>
+    <li><b>In front of you:</b> your deck, your discard pile, your Minutes, your Mandate card, and your Umbrella if you take one.</li>
+  </ul>
+</section>
+
+<section id="setup">
+  <h2><small>4</small>Setup</h2>
+  <p><b>P</b> means the number of players.</p>
+  <ol>
+    <li><b>The city.</b> Lay out the six Domains. Put 1 Rot on Campus, Media and The Street.</li>
+    <li><b>The Rot deck.</b> Shuffle its 17 cards face down beside the city.</li>
+    <li><b>The Crisis deck.</b> Shuffle each tier separately. Stack 4 Tier I cards on 4 Tier II cards on all 6 Tier III cards. Return the rest unseen.</li>
+    <li><b>The Macher pile.</b> Shuffle the 17 Machers and deal 3P + 2 face down (11, 14 or 17). Split them into three stacks, shuffle one Escalation card into each, and pile them up. Turn the top card face up. If it is an Escalation, swap it with the card beneath first.</li>
+    <li><b>The Federation.</b> Set out the Program Grants, the Flagship Grants and P − 2 Umbrellas.</li>
+    <li><b>The supply.</b> Set out the Small Donor, Volunteer, Named Wing, Nachshon, Kingmaker, Community Hero and Scandal piles, and seven Opportunity piles.</li>
+    <li><b>Mandates.</b> Deal one face up to each player.</li>
+    <li><b>Starting decks.</b> Each player shuffles 7 Small Donors and 3 Volunteers and draws 5.</li>
+    <li><b>First player.</b> Whoever most recently sat through a community board meeting. Play goes clockwise.</li>
+  </ol>
+</section>
+
+<section id="round">
+  <h2><small>5</small>A round</h2>
+  <p>A round has three parts: the Crisis, which everyone plays at once; each player's turn, with the Rot answering after every one; and the end of the round.</p>
+
+  <h3>Part 1: the Crisis</h3>
+  <ol>
+    <li><b>Reveal.</b> Flip the top Crisis card. It names a Domain, a severity, the Response needed for your number of players, and the Rot added if it fails.</li>
+    <li><b>Shmooze.</b> Negotiate openly. Say anything; show nothing. All promises are non-binding. Two minutes is plenty. The meeting has to end sometime.</li>
+    <li><b>Commit.</b> Each player places 0, 1 or 2 cards from their hand face down. Restricted cards can't be committed. With an Umbrella you may commit at most 1.</li>
+    <li><b>Reveal.</b> Flip all committed cards at once and total the Response.</li>
+    <li><b>Minutes.</b> Move your previous Minutes to your discard pile. The cards you just committed stay face up in front of you until the next Crisis. These are your Minutes: the public record of what you gave.</li>
+    <li><b>Resolve.</b> If the total is at least the Response needed, the Crisis succeeds.</li>
+  </ol>
+  <div class="twocol">
+    <div style="--c:var(--promenade)"><h3>If it succeeds</h3>
+      <p><b>Credit.</b> The one player who gave the most Response gains a Community Hero. If two or more tie for most, nobody is credited.</p>
+      <p><b>Free-riders.</b> Each player who committed no cards at all draws 1 card.</p></div>
+    <div style="--c:var(--street)"><h3>If it fails</h3>
+      <p>Add the failure Rot to the Domain, one cube at a time.</p>
+      <p><b>Shame.</b> Each player who gave zero Response gains a Scandal.</p>
+      <p><b>Not our mandate.</b> The player whose Mandate is that Domain also gains a Scandal, even if they contributed.</p></div>
+  </div>
+  <div class="callout"><b>Statement of Solidarity</b>You may commit a card with no Response on it: a Scandal, a Community Hero, a Macher, anything that isn't Restricted. Face down, it looks like help. At the reveal it counts for nothing. You committed a card, so you don't get the free-rider's draw, and you gave zero Response, so it doesn't protect you from shame. Its only purpose is to be believed until the reveal. Your Minutes will remember it.</div>
+  <div class="rwrap"><table class="rtable">
+    <thead><tr><th>Severity</th><th>Response needed (3 / 4 / 5 players)</th><th>Rot if it fails</th></tr></thead>
+    <tbody>
+      <tr><td>Minor</td><td>3 / 4 / 5</td><td>1</td></tr>
+      <tr><td>Major</td><td>5 / 6 / 7</td><td>2</td></tr>
+      <tr><td>Severe</td><td>6 / 8 / 10</td><td>3</td></tr>
+    </tbody>
+  </table></div>
+  <p>A worked example is on the <a href="play.html">Play one Crisis</a> page: you take the fourth seat.</p>
+
+  <h3>Part 2: your turn</h3>
+  <p>Starting with the first player and going clockwise, each player takes four steps.</p>
+  <ol>
+    <li><b>Act.</b> You may play one Action card.</li>
+    <li><b>Fund.</b> Play any cards for their Funding, then gain one card that costs no more than your total: from the supply, a Federation grant, an Umbrella, or the top Macher. It goes to your discard pile. Unspent Funding is lost.</li>
+    <li><b>Rot.</b> Flip the top Rot card and add 1 Rot to the Domain it names.</li>
+    <li><b>Clean up.</b> Discard everything you played and everything left in your hand, then draw 5. When your deck runs out, shuffle your discard pile, Minutes included, into a new one.</li>
+  </ol>
+  <p>Community Heroes and Scandals are never bought. Heroes are earned and Scandals are inflicted.</p>
+
+  <h3>Part 3: the end of the round</h3>
+  <ol>
+    <li><b>Escalating Rot.</b> Flip one extra Rot card for each Escalation card beside the Rot deck.</li>
+    <li><b>The Legacy Society.</b> If nobody recruited a Macher this round, the Federation takes the top one. It hasn't fled; it simply leaves the game.</li>
+    <li><b>End check.</b> If no Machers are left in the pile, the game ends. Otherwise pass the first-player marker to the left.</li>
+  </ol>
+</section>
+
+<section id="rot">
+  <h2><small>6</small>The Rot</h2>
+  <p>To add Rot to a Domain with fewer than three cubes, place a cube there. Cards remove Rot; unless a card names one Domain, you may split its removal.</p>
+  <h3>Outbreaks</h3>
+  <p>When Rot would be added to a Domain that already has three, that Domain <b>Outbreaks</b>:</p>
+  <ol>
+    <li>The Domain stays at three.</li>
+    <li>Add 1 Rot to each neighbour. A neighbour already at three Outbreaks too. Each Domain can Outbreak only once per Rot event.</li>
+    <li>When the event is over, <b>one Macher flees</b> to the Aliyah row, however many Domains broke out.</li>
+    <li>If the Aliyah row now holds P Machers, the game ends at once. Everyone loses.</li>
+  </ol>
+  <p>A Rot event is one Rot card, or all the failure Rot from one Crisis. <a href="index.html#the-city">Try it on the city map.</a></p>
+  <h3>Escalation</h3>
+  <p>Three Escalation cards are shuffled into the Macher pile. Whenever one becomes the top card, place it beside the Rot deck, shuffle the Rot discards onto the top of the Rot deck, and turn up the next Macher. Each Escalation card adds one Rot card to the end of every round from then on. As the donors start to go, the community destabilises.</p>
+</section>
+
+<section id="machers">
+  <h2><small>7</small>Machers</h2>
+  <p>The top Macher is always face up, and only it can be recruited.</p>
+  <ul class="stars">
+    <li><b>Cost:</b> 7 Funding, or 5 if the Macher's home Domain has no Rot.</li>
+    <li><b>Recruiting</b> is your one gain for the turn. Resolve the Macher's favour once, then put the Macher in your discard pile.</li>
+    <li><b>In your deck</b> a Macher is worth 6 Kavod and does nothing else: no Funding, no Response, no Action. Machers can't be trashed.</li>
+  </ul>
+  <div class="rwrap"><table class="rtable">
+    <thead><tr><th>Favour</th><th>When you recruit the Macher</th></tr></thead>
+    <tbody>
+      <tr><td>Makes a Call</td><td>Remove up to 2 Rot.</td></tr>
+      <tr><td>Crisis PR</td><td>Trash a Scandal from your hand or discard pile.</td></tr>
+      <tr><td>Opens Doors</td><td>At clean-up this turn, draw 7 cards instead of 5.</td></tr>
+      <tr><td>Insider Access</td><td>Look at the top 3 Rot cards and put them back in any order.</td></tr>
+    </tbody>
+  </table></div>
+  <p class="flav">They bring prestige. They take meetings. They do not stuff envelopes.</p>
+</section>
+
+<section id="federation">
+  <h2><small>8</small>The Federation</h2>
+  <p>The Federation owns the only cards worth two or more Funding. All of them are Restricted. The more Federation money in your deck, the less you are able to give.</p>
+  <div class="rwrap"><table class="rtable">
+    <thead><tr><th>Card</th><th>Cost</th><th>Funding</th><th>Strings</th></tr></thead>
+    <tbody>
+      <tr><td>Program Grant</td><td>3</td><td>2</td><td>Restricted.</td></tr>
+      <tr><td>Flagship Grant</td><td>6</td><td>3</td><td>Restricted. You can't play it for Funding if you removed any Rot this turn.</td></tr>
+    </tbody>
+  </table></div>
+  <h3>The Umbrella</h3>
+  <p>Fiscal sponsorship. An Umbrella costs 4, and only P − 2 are in the game. It stays in front of you for the rest of the game and cannot be given back.</p>
+  <ul class="stars">
+    <li>+1 Funding on every one of your turns, for good.</li>
+    <li>You may commit at most 1 card to each Crisis.</li>
+    <li>You may never gain Volunteers or Advocacy cards.</li>
+    <li>It counts as a Federation card, and Nachshon cards are worth nothing to you.</li>
+  </ul>
+  <p class="flav">Welcome to the family. Please run all press releases past us.</p>
+  <h3>The Legacy Society</h3>
+  <p>At the end of any round in which nobody recruited a Macher, the Federation absorbs the top one. So the pile shrinks every round and the game cannot stall. The donors didn't leave. They just stopped returning your calls.</p>
+</section>
+
+<section id="scoring">
+  <h2><small>9</small>The end, and scoring</h2>
+  <p>The game ends at the end of the round in which the Macher pile runs out: about ten rounds with four players. If the Aliyah row fills first, it ends at once and nobody scores.</p>
+  <p>Add up the Kavod on every card you own, then your Mandate. The score pad has four columns.</p>
+  <div class="rwrap"><table class="rtable">
+    <thead><tr><th>Source</th><th>Kavod</th><th>Column</th></tr></thead>
+    <tbody>
+      <tr><td>Community Hero</td><td>+2 each</td><td>Earned</td></tr>
+      <tr><td>Nachshon</td><td>1 per Community Hero you own, up to 5</td><td>Earned</td></tr>
+      <tr><td>Your Mandate's Domain has no Rot</td><td>+3</td><td>Earned</td></tr>
+      <tr><td>Named Wing</td><td>1 per 2 Federation cards you own, up to 5</td><td>Bought</td></tr>
+      <tr><td>Macher</td><td>+6 each</td><td>Borrowed</td></tr>
+      <tr><td>Kingmaker</td><td>4 if you own more Machers than every rival</td><td>Borrowed</td></tr>
+      <tr><td>Scandal</td><td>−1 each</td><td>Lost</td></tr>
+      <tr><td>Your Mandate's Domain has 3 Rot</td><td>−3</td><td>Lost</td></tr>
+    </tbody>
+  </table></div>
+  <p>Most Kavod wins. Ties go to the most Machers, then the fewest Scandals. Then hold <a href="debrief.html">the debrief</a>. The score pad's columns are its first slide.</p>
+</section>
+
+<section id="rulings">
+  <h2><small>10</small>Rulings</h2>
+  <details><summary>Nobody contributes any Response</summary><p>The Crisis fails. Nobody is credited.</p></details>
+  <details><summary>Who gets the free-rider's draw?</summary><p>Only players who committed no cards at all. A Statement of Solidarity doesn't qualify.</p></details>
+  <details><summary>A failed Crisis adds several Rot</summary><p>Place the cubes one at a time, but they are a single Rot event: each Domain Outbreaks at most once, and at most one Macher flees.</p></details>
+  <details><summary>The Aliyah row fills in the middle of a turn</summary><p>Stop at once. The table loses.</p></details>
+  <details><summary>Someone recruited a Macher this round</summary><p>Then the Federation absorbs nothing this round, whoever did the recruiting.</p></details>
+  <details><summary>Recruiting two Machers in one turn</summary><p>Legal, with two gains and enough Funding. The second is the new top card.</p></details>
+  <details><summary>The Community Hero pile is empty</summary><p>No more credit is given.</p></details>
+  <details><summary>The Scandal pile is empty</summary><p>No more Scandals. Trashed Scandals return to the pile and can be inflicted again.</p></details>
+  <details><summary>Trashing</summary><p>Trashed Community Heroes and Scandals return to their piles. Other trashed cards leave the game. Machers and Umbrellas can't be trashed.</p></details>
+  <details><summary>Showing and trading</summary><p>You may not show your hand or your committed cards before the reveal, and you may not trade or give away cards or Funding.</p></details>
+  <details><summary>Hand size</summary><p>No limit. You always draw 5 at clean-up.</p></details>
+</section>
+
+<section id="modules">
+  <h2><small>11</small>Optional modules</h2>
+  <p>Add these one at a time, after two or three games with the rules above.</p>
+  <div class="rwrap"><table class="rtable">
+    <thead><tr><th>Module</th><th>Rule</th><th>Use when</th></tr></thead>
+    <tbody>
+      <tr><td>Easier Crises</td><td>A successful Crisis also removes 1 Rot from its Domain.</td><td>Tables collapse too often.</td></tr>
+      <tr><td>A Generation Is Lost</td><td>If Education Outbreaks, a second Macher flees.</td><td>Tables survive too easily.</td></tr>
+      <tr><td>Secret Mandates</td><td>Deal Mandates face down and reveal them at the end. Ignore the "not our mandate" Scandal; a Mandate is worth +4 or −4.</td><td>Your group enjoys bluffing.</td></tr>
+      <tr><td>The Joint Statement</td><td>An Umbrella holder who gave at least 1 card to a successful Crisis counts as tied for most, so nobody is credited.</td><td>You want the Federation to bite harder.</td></tr>
+      <tr><td>Budget Exhaustion</td><td>The game also ends, after the round, when both grant piles are empty.</td><td>Leaders can't close games out.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="reference">
+  <h2><small>12</small>Quick reference</h2>
+  <div class="rwrap"><table class="rtable">
+    <tbody>
+      <tr><td>Crisis</td><td>Reveal. Shmooze. Commit 0 to 2 cards face down. Reveal. New Minutes. Success: the sole top contributor gains a Hero; players who committed nothing draw 1. Failure: add the Rot; zero Response gains a Scandal; so does the Domain's Mandate holder.</td></tr>
+      <tr><td>Each turn</td><td>Act (1 Action). Fund (gain 1 card). Rot (flip 1 Rot card). Clean up (discard all, draw 5).</td></tr>
+      <tr><td>End of round</td><td>Extra Rot cards for each Escalation. If nobody recruited, the Federation absorbs the top Macher. No Machers left: score.</td></tr>
+      <tr><td>Outbreak</td><td>The fourth Rot: the Domain stays at 3 and spreads 1 to each neighbour. One Macher flees per Rot event. Aliyah row = P: everyone loses.</td></tr>
+      <tr><td>Macher</td><td>Cost 7, or 5 if its home is clean. One favour, then 6 Kavod of dead weight.</td></tr>
+      <tr><td>Score</td><td>Heroes +2 · Machers +6 · Scandals −1 · Legacy cards as printed · Mandate +3 or −3.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="changes">
+  <h2><small>13</small>What changed, and why</h2>
+  <p>Macher began as a board game. In 2026 it was rebuilt as a card game, and the rules above are the fifth version. This is what changed in it, and the reason for each change.</p>
+  <div class="rwrap"><table class="rtable">
+    <thead><tr><th>Change</th><th>Why</th></tr></thead>
+    <tbody>
+      <tr><td>Small Donors read "Funding 1 or Response 1". You start with 7 Donors and 3 Volunteers.</td><td>Giving has to cost you money you wanted for yourself.</td></tr>
+      <tr><td>Credit goes only to the sole top contributor. Ties earn nothing.</td><td>A shared Hero made contributing the obvious play.</td></tr>
+      <tr><td>The free-rider's draw is only for players who committed no cards. The Statement of Solidarity was added.</td><td>Committing a dead card was a free way to tidy your hand.</td></tr>
+      <tr><td>Volunteers remove up to 2 Rot.</td><td>The table needs spare capacity against one Rot card per turn.</td></tr>
+      <tr><td>Escalation cards moved into the Macher pile.</td><td>The threat should grow at the pace the game itself moves.</td></tr>
+      <tr><td>At most one Macher flees per Rot event.</td><td>A single card flip could end the game.</td></tr>
+      <tr><td>The Federation was restored: Restricted grants, Umbrellas and the Legacy Society.</td><td>It brings back the second front, and it puts a limit on the length of the game.</td></tr>
+      <tr><td>Mandate cards were added.</td><td>Players need unequal stakes to argue over: "not our mandate".</td></tr>
+      <tr><td>Machers cost 7, or 5 if their home is clean.</td><td>Pacing.</td></tr>
+      <tr><td>The Legacy row was added, and Kavod is scored by where it came from.</td><td>Kavod is bought, earned or borrowed.</td></tr>
+      <tr><td>The Minutes were added.</td><td>The table needs a memory of who gave what.</td></tr>
+      <tr><td>The Rot deck is weighted by Domain. The Crisis deck comes in three tiers.</td><td>Each part of the city has a character, and the threat grows as decks do.</td></tr>
+      <tr><td>Heroes can't be bought, and hands can't be shown.</td><td>Credit is earned or stolen, and promises have to stay unverifiable.</td></tr>
+    </tbody>
+  </table></div>
+  <h3>What is being tested now</h3>
+  <ul class="stars">
+    <li>Does one free-rider at a generous table win more than their share of games?</li>
+    <li>Does a table where everyone defects collapse?</li>
+    <li>Does a table where everyone gives survive, without the biggest giver always winning?</li>
+    <li>Does "give just enough" beat both?</li>
+  </ul>
+  <p>The numbers most likely to move: what a Volunteer removes, what a Macher costs, the Crisis thresholds, and how many Umbrellas there are. <a href="founding-players.html">Founding Players</a> see the next entry in this log first.</p>
+  <div class="log">Next entry: after the first pilot tables. <span class="ph">[DATE]</span></div>
+</section>
+
+</div>
+</div>
+</main>
+
+<footer>
+  <div class="in">
+    <span class="lock"><span class="star"></span> Fractured Star Games</span>
+    <div class="ticks" aria-hidden="true">
+      <span class="star" style="color:var(--campus)"></span><span class="star" style="color:var(--media)"></span><span class="star" style="color:var(--politics)"></span>
+      <span class="star" style="color:var(--street)"></span><span class="star" style="color:var(--promenade)"></span><span class="star" style="color:var(--education)"></span>
+    </div>
+    <nav aria-label="Footer"><a href="index.html">Home</a><a href="play.html">Play one Crisis</a><a href="rules.html">How to play</a><a href="cards.html">The cards</a><a href="game-nights.html">Game nights</a><a href="debrief.html">The debrief</a><a href="founding-players.html">Founding Players</a><a href="questions.html">Fair questions</a></nav>
+    <p class="disclose">Concept art made with AI. Final art by <span class="ph">[ARTIST]</span>. Macher is a playtest edition; rules and counts will change.</p>
+    <p class="small">Built for the people who actually show up. © 2026 Fractured Star Games · <span class="ph">[CONTACT EMAIL]</span></p>
+    <nav class="second" aria-label="Small print"><a href="privacy.html">Privacy and terms</a></nav>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>

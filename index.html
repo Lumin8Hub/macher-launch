@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Macher: a card game about community politics</title>
+<meta name="description" content="A darkly funny, semi-cooperative card game about saving a Jewish community, while quietly making sure you come out ahead. In playtest now. Founding Players wanted.">
+<meta property="og:title" content="Macher: United We Stand. Divided We Fundraise.">
+<meta property="og:description" content="Promise two cards. Give one. Find out who you are at the meeting.">
+<meta property="og:image" content="img/cover-art.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#141D29">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Courier+Prime:ital@0;1&family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<p class="notice">Macher is in playtest. <a href="founding-players.html">Founding Players wanted.</a></p>
+
+<nav class="nav" aria-label="Main">
+  <div class="in">
+    <a class="brand" href="#top"><span class="star"></span>MACHER</a>
+    <div class="links" id="nav-links">
+      <a class="link" href="play.html">Play</a>
+      <a class="link" href="rules.html">How to play</a>
+      <a class="link" href="cards.html">The cards</a>
+      <a class="link" href="game-nights.html">Game nights</a>
+      <a class="link" href="founding-players.html">Founding Players</a>
+      <a class="link" href="questions.html">Questions</a>
+    </div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <a class="btn teal" href="#play">Play one Crisis</a>
+  </div>
+</nav>
+
+<!-- SCENE 3: the table -->
+<header class="scene hero grid" id="top">
+  <div class="bg"><img src="img/hero-table.jpg" alt="Four people arguing over a card game at a meeting table at night, with an office tower in the window behind them"></div>
+  <div class="hero-body">
+    <div class="in">
+      <span class="eyebrow rv">The Federation doesn't fund the bold</span>
+      <h1 class="wordmark rv" style="--d:.08s">Macher</h1>
+      <p class="sub rv" style="--d:.16s">A card game about saving your community, while quietly making sure you come out ahead.</p>
+      <span class="pill rv" style="--d:.24s">United We Stand. Divided We Fundraise.</span>
+      <div class="btn-row rv" style="--d:.32s">
+        <a class="btn teal" href="#play">Play one Crisis</a>
+        <a class="btn ghost" href="founding-players.html">Become a Founding Player</a>
+      </div>
+      <p class="meta rv" style="--d:.4s">3 to 5 players · Playtest edition · Concept art made with AI</p>
+    </div>
+  </div>
+</header>
+
+<!-- SCENE 4: why we made this -->
+<section class="scene deep mission" id="mission">
+  <div class="in">
+    <span class="eyebrow rv">Why we made this</span>
+    <h2 class="rv">The fight is real.<br>So is the infighting.</h2>
+    <div class="split wide-left" style="align-items:start;margin-top:28px">
+      <div class="rv">
+        <p>Antisemitism is rising — on campus, in the headlines, on the street. And too often, the response from inside our own community is a committee, a turf war, and three competing press releases.</p>
+        <p>Macher is a game about exactly that — not to mock it, but to name it. The hardest obstacle to fighting hate from the outside is sometimes the way we fracture on the inside: the crabs in the bucket, the scramble for kavod, the <em>macher</em> who'd rather win the room than win the fight. Every community knows these dynamics. Almost none of us ever get to laugh at them together, out loud, around a table.</p>
+        <p>That's the whole idea. Macher is satire with a purpose: a mirror sharp enough to recognize ourselves in, and funny enough that we can actually talk about it afterward.</p>
+        <p>This isn't our community performed for outsiders. It's an inside game — for activists, organizers, lay leaders, students, federation pros, and anyone who's ever sat through <em>the meeting</em>.</p>
+      </div>
+      <figure class="frame crop-r rv" style="margin:0;--d:.15s">
+        <img src="img/scene-meeting.jpg" alt="A committee meeting seen from above. Everyone is busy. Nobody is looking at the single black cube in the middle of the table." loading="lazy">
+      </figure>
+    </div>
+    <p class="pull rv">The game is the diagnosis.<br>The conversation is the medicine.</p>
+    <p class="tone-note rv narrow">The Rot in this game stands for real antisemitism, and the game never jokes about it. The satire is aimed at us: how a community responds, competes and takes credit while the threat grows.</p>
+  </div>
+</section>
+
+<!-- SCENE 5: play one crisis -->
+<section class="scene grid" id="play">
+  <div class="in">
+    <span class="eyebrow rv">Ninety seconds, no rules to read</span>
+    <h2 class="rv">Play one Crisis</h2>
+    <p class="lede rv">A Crisis has hit the city. The table survives it only if enough of you give cards. Every card you give is one you don't spend on your own organisation.</p>
+
+    <div class="crisis-app panelbox rv" id="crisis-app" style="margin-top:28px">
+      <div style="--cw:250px"><div data-card="counter-rally"></div></div>
+      <div class="crisis-main">
+        <div data-before>
+          <p class="eyebrow">Around the table</p>
+          <div class="seat" style="--c:var(--campus)"><span class="roundel"><img src="img/char-dana.jpg" alt=""></span>
+            <div class="say"><b>Dana · Students First Coalition</b><span class="flav">I'm giving two Small Donors.</span></div></div>
+          <div class="seat" style="--c:var(--media)"><span class="roundel"><img src="img/char-marc.jpg" alt=""></span>
+            <div class="say"><b>Marc · The Narrative Project</b><span class="flav">You'll get a real contribution from us.</span></div></div>
+          <div class="seat" style="--c:var(--education)"><span class="roundel"><img src="img/char-avi.jpg" alt=""></span>
+            <div class="say"><b>Avi · Curriculum Alliance</b><span class="flav">The Street isn't really our mandate.</span></div></div>
+
+          <p class="you-are">You are in the fourth seat: <b>Show Up Network</b>. The Street is <b>your</b> Mandate. The Crisis needs <b>6</b> Response from the four of you. All promises are non-binding.</p>
+
+          <p class="eyebrow">Your hand. Commit none, one or two cards, face down.</p>
+          <div class="hand" role="group" aria-label="Your hand"></div>
+          <p class="tally" aria-live="polite"></p>
+          <p class="hint" aria-live="polite"></p>
+          <button class="btn teal" type="button" data-reveal>Reveal</button>
+        </div>
+        <div data-after hidden></div>
+      </div>
+    </div>
+    <noscript><p class="small">The playable Crisis needs JavaScript. The rules are in the <a href="#round">next section</a>.</p></noscript>
+  </div>
+</section>
+
+<div class="divider"><span class="star"></span></div>
+
+<!-- SCENE 6: how a round works -->
+<section class="scene" id="round">
+  <div class="in">
+    <span class="eyebrow rv">How a round works</span>
+    <h2 class="rv">Promise. Commit. Reveal.</h2>
+    <div class="split" style="margin-top:26px">
+      <figure class="frame rv" style="margin:0"><img src="img/scene-reveal.jpg" alt="Four pairs of hands turning over cards at the same moment. One pair of hands is empty." loading="lazy"></figure>
+      <div class="rv" style="--d:.12s">
+        <ol class="qs">
+          <li><b>The Crisis.</b> One hits a part of the city. You argue, promise and bluff. Then everyone commits up to two cards face down, and all of them flip at once. What you gave stays face up in front of you, as your Minutes, until the next Crisis.</li>
+          <li><b>Your turn.</b> Play an action. Spend what you kept on your own organisation: a volunteer, a grant from the Federation, or the big donor everyone is chasing.</li>
+          <li><b>The Rot answers.</b> After every turn it spreads somewhere. A fourth cube in one place is an Outbreak, and an Outbreak drives a donor out of the community.</li>
+        </ol>
+      </div>
+    </div>
+    <div class="split wide-right" style="margin-top:56px">
+      <div class="cardrow rv" style="--cw:230px"><div data-card="small-donor"></div></div>
+      <div class="rv" style="--d:.12s">
+        <h3>The whole game is on this card</h3>
+        <p class="lede">Funding 1 <em>or</em> Response 1. Each time a card leaves your hand it does one job. Give it to the Crisis and you cannot spend it. Spend it and you did not give.</p>
+        <p>You start with seven of these and three Volunteers. Everything else you build as you play.</p>
+        <p class="small">Macher is a semi-cooperative deck-builder for three to five players. <a href="rules.html">Read the rules</a>, or <a href="cards.html">see every card</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 7: meet the table -->
+<section class="scene panel" id="table">
+  <div class="in">
+    <span class="eyebrow rv">Meet the table</span>
+    <h2 class="rv">Four organisations. One city. No budget.</h2>
+    <p class="lede rv">Each of you leads a small advocacy organisation with a Mandate: the part of the city that is yours to look after. It is worth 3 Kavod if it ends the game clean, and it costs you 3 if it doesn't.</p>
+    <div class="cols4" style="margin-top:30px">
+      <article class="person rv" style="--c:var(--campus)">
+        <div class="portrait"><img src="img/char-dana.jpg" alt="Dana, in a red cardigan with a clipboard, beside a campus information table" loading="lazy"></div>
+        <div><h3>Dana</h3><span class="org"><span class="icon" style="--i:var(--i-campus)"></span> Students First Coalition · Campus</span>
+          <p>Says what she'll give, then gives it. Keeps the receipts.</p><p class="flav">We're the only ones who understand campus.</p></div>
+      </article>
+      <article class="person rv" style="--c:var(--media);--d:.08s">
+        <div class="portrait"><img src="img/char-marc.jpg" alt="Marc, in a teal jumper, looking up from his phone in a media office" loading="lazy"></div>
+        <div><h3>Marc</h3><span class="org"><span class="icon" style="--i:var(--i-media)"></span> The Narrative Project · Media</span>
+          <p>Promises a real contribution. The Minutes will say what it was.</p><p class="flav">If it isn't trending, did it happen?</p></div>
+      </article>
+      <article class="person rv" style="--c:var(--street);--d:.16s">
+        <div class="portrait"><img src="img/char-yael.jpg" alt="Yael, in an orange rain jacket, carrying coffees beside a coach bus" loading="lazy"></div>
+        <div><h3>Yael</h3><span class="org"><span class="icon" style="--i:var(--i-street)"></span> Show Up Network · The Street</span>
+          <p>Says nothing in the meeting. Gives the most.</p><p class="flav">Statements are cheap. Buses are not.</p></div>
+      </article>
+      <article class="person rv" style="--c:var(--education);--d:.24s">
+        <div class="portrait"><img src="img/char-avi.jpg" alt="Avi, in an amber blazer, holding folders and raising one palm" loading="lazy"></div>
+        <div><h3>Avi</h3><span class="org"><span class="icon" style="--i:var(--i-education)"></span> Curriculum Alliance · Education</span>
+          <p>Would love to help. It isn't really his mandate.</p><p class="flav">It's always about the curriculum.</p></div>
+      </article>
+    </div>
+    <p class="small rv" style="margin-top:22px">Next game they will all swap. Everyone at this table is each of these people sometimes.</p>
+  </div>
+</section>
+
+<!-- SCENE 8: the city -->
+<section class="scene grid" id="the-city">
+  <div class="in">
+    <div class="split wide-right" style="align-items:start">
+      <div>
+        <span class="eyebrow rv">The city</span>
+        <h2 class="rv">Six Domains. One Rot.</h2>
+        <p class="lede rv">The city is six cards. The Rot lands on them one cube at a time, after every player's turn.</p>
+        <p class="rv">A Domain holds three. The fourth is an <b>Outbreak</b>: it spills one cube into every neighbour, and one Macher leaves the community.</p>
+        <p class="rv"><b>Try it.</b> Tap a Domain to add Rot. Campus and The Street are hit most often. The Promenade is hit least, but it touches three others.</p>
+        <p class="aliyah rv" id="aliyah" aria-live="polite"></p>
+        <p class="city-log rv" id="city-log" aria-live="polite"></p>
+        <button class="btn ghost rv" type="button" id="city-reset">Reset the city</button>
+      </div>
+      <div class="city rv" id="city" style="--d:.12s"></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><span class="star"></span></div>
+
+<!-- SCENE 9: the Federation -->
+<section class="scene" id="federation">
+  <div class="bg flip"><img src="img/scene-federation.jpg" alt="Three people wait on a bench in an institutional lobby, each holding an application folder tied with red tape" loading="lazy"></div>
+  <div class="in">
+    <div class="split">
+      <div></div>
+      <div>
+        <span class="eyebrow rv">The second front</span>
+        <h2 class="rv">The Federation</h2>
+        <p class="lede rv">The legacy institution holds the only big money in the game, and it comes with strings.</p>
+        <ul class="stars rv">
+          <li><b>Restricted funds.</b> A grant pays for your organisation. It can never be given to a Crisis. The more Federation money in your deck, the less you are able to help.</li>
+          <li><b>The Umbrella.</b> Fiscal sponsorship: one more Funding every turn, for the rest of the game. In return you may commit one card to a Crisis, not two.</li>
+          <li><b>The Legacy Society.</b> In any round when nobody recruits a big donor, the Federation absorbs one. They didn't leave. They just stopped returning your calls.</li>
+        </ul>
+        <div class="cardrow rv" style="--cw:176px;justify-content:flex-start;margin-top:22px">
+          <div data-card="grant"></div><div data-card="umbrella"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 10: the Machers -->
+<section class="scene panel" id="machers">
+  <div class="in">
+    <span class="eyebrow rv">The prize</span>
+    <h2 class="rv">The Machers</h2>
+    <p class="lede rv">The big donors everyone is chasing. Each is worth 6 Kavod, does you one favour on the way in, and is dead weight in your deck from then on.</p>
+    <p class="flav rv" style="font-size:19px;color:var(--cream)">They bring prestige. They take meetings. They do not stuff envelopes.</p>
+    <div class="cardrow three rv" style="--cw:186px;margin-top:28px">
+      <div data-card="macher-tech-exit"></div><div data-card="macher-retired-anchor"></div><div data-card="macher-gala-cochair"></div>
+      <div data-card="macher-grandparent"></div><div data-card="macher-rally-bankroller"></div><div data-card="macher-caterer"></div>
+    </div>
+    <p class="small rv" style="margin-top:22px;text-align:center">Six of the seventeen. A Macher costs less when the part of the city they call home is free of Rot. <a href="cards.html#machers">Meet the other eleven.</a></p>
+  </div>
+</section>
+
+<!-- SCENE 11: bought, earned, borrowed -->
+<section class="scene" id="kavod">
+  <div class="in">
+    <span class="eyebrow rv">How you win</span>
+    <h2 class="rv">Bought, earned, borrowed</h2>
+    <p class="lede rv">Most Kavod wins. Kavod is honour, and everyone at the table is after it, whatever they say they are doing. What differs is where it comes from.</p>
+    <div class="cols3" style="margin-top:28px">
+      <article class="path rv" style="--c:var(--bought)">
+        <div class="pic"><img src="img/path-sellout.jpg" alt="A ribbon-cutting at a new building wing, while people carry boxes behind the glass" loading="lazy"></div>
+        <div class="tx"><span class="how">Bought</span><h3>The Sellout</h3><p>Federation grants and a Named Wing. Worth nothing if you ever earned credit for the work.</p><p class="flav">Your name on the building. Someone else's name on the work.</p></div>
+      </article>
+      <article class="path rv" style="--c:var(--earned);--d:.1s">
+        <div class="pic"><img src="img/path-nachshon.jpg" alt="One person wades into the sea holding a folder overhead while the others watch from the shore" loading="lazy"></div>
+        <div class="tx"><span class="how">Earned</span><h3>The Nachshon</h3><p>Community Heroes, a clean Mandate, and the credit for giving the most. Worth nothing under the Umbrella.</p><p class="flav">First into the sea. Still waiting on the reimbursement.</p></div>
+      </article>
+      <article class="path rv" style="--c:var(--borrowed);--d:.2s">
+        <div class="pic"><img src="img/path-kingmaker.jpg" alt="At a reception, one person introduces two guests to each other" loading="lazy"></div>
+        <div class="tx"><span class="how">Borrowed</span><h3>The Kingmaker</h3><p>Machers in your deck, and a bonus for holding more of them than anyone else.</p><p class="flav">Doesn't need a title. Has everyone's number.</p></div>
+      </article>
+    </div>
+
+    <div class="split wide-right" style="margin-top:56px;align-items:start">
+      <div class="rv">
+        <h3>The score pad is the first slide of the debrief</h3>
+        <p>At the end you add up your Kavod in four columns. Then you look at who won, and how.</p>
+        <p class="small">A sample game, for illustration. Yael and Marc tie on 15. The tiebreak is most Machers.</p>
+      </div>
+      <div class="rv" style="--d:.12s">
+        <div class="padwrap">
+        <table class="pad">
+          <thead><tr><th scope="col">Sample game</th><th scope="col" class="e">Earned</th><th scope="col" class="b">Bought</th><th scope="col" class="w">Borrowed</th><th scope="col" class="l">Lost</th><th scope="col" class="t">Kavod</th></tr></thead>
+          <tbody>
+            <tr><td>Yael</td><td>9</td><td>0</td><td>6</td><td>0</td><td class="t">15</td></tr>
+            <tr class="win"><td>Marc ★</td><td>2</td><td>0</td><td>16</td><td>−3</td><td class="t">15</td></tr>
+            <tr><td>Dana</td><td>6</td><td>0</td><td>6</td><td>−1</td><td class="t">11</td></tr>
+            <tr><td>Avi</td><td>0</td><td>4</td><td>6</td><td>−1</td><td class="t">9</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <div class="legend">
+          <div style="--c:var(--earned)"><b>Earned</b>Community Heroes, Nachshon, a clean Mandate</div>
+          <div style="--c:var(--bought)"><b>Bought</b>Named Wings</div>
+          <div style="--c:var(--borrowed)"><b>Borrowed</b>Machers, Kingmaker</div>
+          <div style="--c:var(--lost)"><b>Lost</b>Scandals, a Mandate left to rot</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 12: how everyone loses -->
+<section class="scene" id="lose">
+  <div class="bg"><img src="img/scene-aliyah.jpg" alt="An empty banquet hall after the guests have gone. Four suitcases stand by the door." loading="lazy"></div>
+  <div class="in">
+    <div class="narrow" style="max-width:520px">
+      <span class="eyebrow rv">How everyone loses</span>
+      <h2 class="rv">The Aliyah row</h2>
+      <p class="lede rv">Every Outbreak drives one Macher out of the community. They are set down, face up, in a row.</p>
+      <p class="rv">When the row holds as many Machers as there are players, the community has fled. The game ends at once. Nobody wins, including whoever was ahead.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 13: the debrief -->
+<section class="scene deep" id="debrief">
+  <div class="in">
+    <div class="split" style="align-items:start">
+      <div>
+        <span class="eyebrow rv">Ten minutes, every game</span>
+        <h2 class="rv">The debrief</h2>
+        <p class="lede rv">Macher is a learning simulation. When the game ends, in a win or in collapse, the table spends ten minutes on the real questions.</p>
+        <figure class="frame rv" style="margin:22px 0 0"><img src="img/scene-debrief.jpg" alt="After the game: chairs pulled into a circle, people laughing, a flip chart with four blank columns" loading="lazy"></figure>
+        <p class="rv" style="margin-top:18px"><a class="btn ghost" href="debrief.html">Open the debrief on your phone</a></p>
+      </div>
+      <ol class="qs rv" style="--d:.12s">
+        <li>Look at the Minutes and the Aliyah row. Where did cooperation break down, and why was defecting so tempting?</li>
+        <li>Whose Kavod was bought, whose was earned, and whose was borrowed? Did the winner keep the community alive?</li>
+        <li>Did the Federation's money make anyone less willing, or less able, to help?</li>
+        <li>Which Crisis did everyone decide was "not our mandate"?</li>
+        <li>Who took credit for work they didn't do, and did anyone call it out?</li>
+        <li>What small change in the real world would have let this community hold together?</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 14: bring it to your organisation -->
+<section class="scene" id="org">
+  <div class="bg strong"><img src="img/gamenight-room.jpg" alt="A community hall with five tables of four people playing cards, and a facilitator walking between them" loading="lazy"></div>
+  <div class="in">
+    <div style="max-width:540px">
+      <span class="eyebrow rv">For boards, staff teams and leadership cohorts</span>
+      <h2 class="rv">Bring it to your organisation</h2>
+      <p class="lede rv">A game, a guided debrief, and one page to keep: the Minutes of who gave what.</p>
+      <ul class="stars rv">
+        <li><b>Evening.</b> Two hours. The default game night.</li>
+        <li><b>Full session.</b> Two and a half hours, for a retreat or a cohort day.</li>
+        <li><b>Short session.</b> Ninety minutes. <span class="tag">In testing</span></li>
+      </ul>
+      <div class="btn-row rv"><a class="btn teal" href="game-nights.html">Game nights</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 15: founding players -->
+<section class="scene panel" id="founders">
+  <div class="in">
+    <div class="split">
+      <div>
+        <span class="eyebrow rv">Before it's printed</span>
+        <h2 class="rv">Founding Players</h2>
+        <p class="lede rv">We need tables of real people to play Macher and tell us where it's true and where it's off.</p>
+        <ul class="stars rv">
+          <li>Volunteer, and we invite you to a test game near you.</li>
+          <li>One evening: two hours, four players and a host, printed cards.</li>
+          <li>A three-minute form afterwards. That's it.</li>
+          <li>Your name in the rulebook, as you choose, and a numbered Founding Player card.</li>
+        </ul>
+        <div class="btn-row rv"><a class="btn teal" href="founding-players.html">Volunteer for a table</a></div>
+      </div>
+      <figure class="frame rv" style="margin:0;--d:.15s">
+        <img src="img/founding-table.jpg" alt="Four people playing cards at a dining table while a host writes on a clipboard. A dog is asleep under the table." loading="lazy">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 16: in the box -->
+<section class="scene" id="box">
+  <div class="in">
+    <div class="split">
+      <div class="rv" style="display:grid;place-items:center">
+        <div class="boxmock"><img src="img/cover-art.jpg" alt="Box cover concept: four people at a meeting table, a city in the window" loading="lazy">
+          <div class="ttl"><p class="wordmark">Macher</p><span>The zero-sum game of community unity</span></div></div>
+      </div>
+      <div>
+        <span class="eyebrow rv">In the box</span>
+        <h2 class="rv">Cards, cubes and a score pad</h2>
+        <ul class="stars rv">
+          <li>Six oversized Domain cards: the city.</li>
+          <li>About 330 cards: your starting deck, the things you can build it with, the Federation's grants, seventeen Machers and eighteen Crises.</li>
+          <li>Twenty-four Rot cubes.</li>
+          <li>Reference cards and a score pad with four columns.</li>
+        </ul>
+        <p class="small rv">Playtest edition. Every count here will change before printing, and the Founding Players are the reason.</p>
+        <figure class="frame rv" style="margin:18px 0 0"><img src="img/components-flatlay.jpg" alt="The game laid out from above: six coloured cards in two rows, black cubes, stacks of navy-backed cards" loading="lazy"></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><span class="star"></span></div>
+
+<!-- SCENE 17: fair questions -->
+<section class="scene" id="faq">
+  <div class="in narrow">
+    <span class="eyebrow rv">Fair questions</span>
+    <h2 class="rv">Is this game okay?</h2>
+    <div class="rv">
+      <details open><summary>Is this game okay?</summary><p>It is satire from inside, aimed at how we respond and never at the threat. Every card is read for truth and tone by a Council of activists, community professionals and lay leaders before it is printed. <span class="ph">[COUNCIL NAMES]</span></p></details>
+      <details><summary>Is it against the Federation?</summary><p>The Federation in the game is a composite, and it never does anything a player didn't choose. The game is hardest on the players: every one of us is a small organisation behaving badly.</p></details>
+      <details><summary>Do I need to be Jewish to play?</summary><p>No. If you have ever sat on a committee you will recognise all of it. Macher means big shot. Kavod means honour. That is most of the Yiddish.</p></details>
+      <details><summary>Is the art made with AI?</summary><p>What you see on this site is concept art made with AI, directed and checked by the designer. Final art for the printed game: <span class="ph">[ARTIST]</span>.</p></details>
+      <details><summary>How long is a game?</summary><p>The target is 60 to 75 minutes. The Founding Players are testing that now, and the box will print the number they find.</p></details>
+      <details><summary>Was there a board version?</summary><p>Yes. Earlier drafts had a board, chips and a tower. The card edition replaced them in 2026.</p></details>
+      <details><summary>Can I buy it?</summary><p>Not yet. Macher is in playtest. <a href="#join">Leave your email</a> and we will tell you when it launches, or <a href="founding-players.html">play it now as a Founding Player</a>.</p></details>
+      <details><summary>Where does the game stand politically?</summary><p>It is written from inside the world of Jewish community advocacy, and its Crisis cards show the threats as that world sees them. It takes no side in elections or between movements, and it is not a game about the Middle East.</p></details>
+    </div>
+    <p class="rv" style="margin-top:20px"><a href="questions.html">All the questions, and the answers.</a></p>
+  </div>
+</section>
+
+<!-- SCENE 18: closing -->
+<section class="scene" id="join" style="min-height:min(760px,90vh)">
+  <div class="bg top"><img src="img/closing-chairs.jpg" alt="The empty meeting room at dawn. The cards are squared into one stack with a single black cube on top." loading="lazy"></div>
+  <div class="in" style="text-align:center">
+    <span class="eyebrow rv">Meeting adjourned</span>
+    <h2 class="rv">See you at the table.</h2>
+    <form class="signup rv" data-signup style="margin:22px auto 0;text-align:left">
+      <label for="join-email">Tell me when Macher launches</label>
+      <div class="row"><input id="join-email" type="email" required placeholder="you@example.com" autocomplete="email"><button class="btn teal" type="submit">Sign me up</button></div>
+      <input class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <span class="form-msg" role="status"></span>
+      <small class="small">No spam. Launch news and a few chances to weigh in. Unsubscribe anytime.</small>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="in">
+    <span class="lock"><span class="star"></span> Fractured Star Games</span>
+    <div class="ticks" aria-hidden="true">
+      <span class="star" style="color:var(--campus)"></span><span class="star" style="color:var(--media)"></span><span class="star" style="color:var(--politics)"></span>
+      <span class="star" style="color:var(--street)"></span><span class="star" style="color:var(--promenade)"></span><span class="star" style="color:var(--education)"></span>
+    </div>
+    <nav aria-label="Footer"><a href="index.html">Home</a><a href="play.html">Play one Crisis</a><a href="rules.html">How to play</a><a href="cards.html">The cards</a><a href="game-nights.html">Game nights</a><a href="debrief.html">The debrief</a><a href="founding-players.html">Founding Players</a><a href="questions.html">Fair questions</a></nav>
+    <p class="disclose">Concept art made with AI. Final art by <span class="ph">[ARTIST]</span>. Macher is a playtest edition; rules and counts will change.</p>
+    <p class="small">Built for the people who actually show up. © 2026 Fractured Star Games · <span class="ph">[CONTACT EMAIL]</span></p>
+    <nav class="second" aria-label="Small print"><a href="privacy.html">Privacy and terms</a></nav>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>

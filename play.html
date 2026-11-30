@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Play one Crisis · Macher</title>
+<meta name="description" content="Ninety seconds, no rules to read. Three people have promised to help. Commit your cards face down and find out who you are at the meeting.">
+<meta property="og:title" content="Play one Crisis · Macher">
+<meta property="og:description" content="Promise two cards. Give one. Find out who you are at the meeting.">
+<meta property="og:image" content="img/cover-art.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#141D29">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Courier+Prime:ital@0;1&family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <div class="in">
+    <a class="brand" href="index.html"><span class="star"></span>MACHER</a>
+    <div class="links" id="nav-links">
+      <a class="link" href="play.html" aria-current="page">Play</a>
+      <a class="link" href="rules.html">How to play</a>
+      <a class="link" href="cards.html">The cards</a>
+      <a class="link" href="game-nights.html">Game nights</a>
+      <a class="link" href="founding-players.html">Founding Players</a>
+      <a class="link" href="questions.html">Questions</a>
+    </div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <a class="btn teal" href="founding-players.html">Founding Players</a>
+  </div>
+</nav>
+
+<main>
+<section class="scene grid page-top" id="play">
+  <div class="in">
+    <p class="sent" id="sent-result" hidden>Someone sent you their result: <b></b>. Same Crisis, same table. Your turn.</p>
+    <span class="eyebrow">Ninety seconds, no rules to read</span>
+    <h1>Play one Crisis</h1>
+    <p class="lede">A Crisis has hit the city. The table survives it only if enough of you give cards. Every card you give is one you don't spend on your own organisation.</p>
+
+    <div class="crisis-app panelbox" id="crisis-app" style="margin-top:28px">
+      <div style="--cw:250px"><div data-card="counter-rally"></div></div>
+      <div class="crisis-main">
+        <div data-before>
+          <p class="eyebrow">Around the table</p>
+          <div class="seat" style="--c:var(--campus)"><span class="roundel"><img src="img/char-dana.jpg" alt=""></span>
+            <div class="say"><b>Dana · Students First Coalition</b><span class="flav">I'm giving two Small Donors.</span></div></div>
+          <div class="seat" style="--c:var(--media)"><span class="roundel"><img src="img/char-marc.jpg" alt=""></span>
+            <div class="say"><b>Marc · The Narrative Project</b><span class="flav">You'll get a real contribution from us.</span></div></div>
+          <div class="seat" style="--c:var(--education)"><span class="roundel"><img src="img/char-avi.jpg" alt=""></span>
+            <div class="say"><b>Avi · Curriculum Alliance</b><span class="flav">The Street isn't really our mandate.</span></div></div>
+
+          <p class="you-are">You are in the fourth seat: <b>Show Up Network</b>. The Street is <b>your</b> Mandate. The Crisis needs <b>6</b> Response from the four of you. All promises are non-binding.</p>
+
+          <p class="eyebrow">Your hand. Commit none, one or two cards, face down.</p>
+          <div class="hand" role="group" aria-label="Your hand"></div>
+          <p class="tally" aria-live="polite"></p>
+          <p class="hint" aria-live="polite"></p>
+          <button class="btn teal" type="button" data-reveal>Reveal</button>
+        </div>
+        <div data-after hidden></div>
+      </div>
+    </div>
+    <noscript><p class="small">The playable Crisis needs JavaScript. The rules are on the <a href="rules.html">How to play</a> page.</p></noscript>
+  </div>
+</section>
+
+<section class="scene deep">
+  <div class="in">
+    <span class="eyebrow rv">What you just learned</span>
+    <h2 class="rv">That was most of the game</h2>
+    <div class="cols3 rv" style="margin-top:24px">
+      <div class="panelbox"><h3>One job</h3><p>A Small Donor is Funding 1 <em>or</em> Response 1. Give it to the Crisis and you cannot spend it on yourself.</p></div>
+      <div class="panelbox"><h3>Restricted</h3><p>The Federation's grants pay for your organisation. They can never be given to a Crisis, however bad it is.</p></div>
+      <div class="panelbox"><h3>The Minutes</h3><p>What you gave stays face up in front of you until the next Crisis. Everyone can read it.</p></div>
+    </div>
+    <p class="rv" style="margin-top:22px">In the full game this happens every round, for about ten rounds, while the Rot spreads and everyone races for the same seventeen donors.</p>
+    <div class="btn-row rv">
+      <a class="btn teal" href="rules.html">How to play</a>
+      <a class="btn ghost" href="cards.html">See the cards</a>
+      <a class="btn ghost" href="founding-players.html">Play the real thing</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="in">
+    <span class="lock"><span class="star"></span> Fractured Star Games</span>
+    <div class="ticks" aria-hidden="true">
+      <span class="star" style="color:var(--campus)"></span><span class="star" style="color:var(--media)"></span><span class="star" style="color:var(--politics)"></span>
+      <span class="star" style="color:var(--street)"></span><span class="star" style="color:var(--promenade)"></span><span class="star" style="color:var(--education)"></span>
+    </div>
+    <nav aria-label="Footer"><a href="index.html">Home</a><a href="play.html">Play one Crisis</a><a href="rules.html">How to play</a><a href="cards.html">The cards</a><a href="game-nights.html">Game nights</a><a href="debrief.html">The debrief</a><a href="founding-players.html">Founding Players</a><a href="questions.html">Fair questions</a></nav>
+    <p class="disclose">Concept art made with AI. Final art by <span class="ph">[ARTIST]</span>. Macher is a playtest edition; rules and counts will change.</p>
+    <p class="small">Built for the people who actually show up. © 2026 Fractured Star Games · <span class="ph">[CONTACT EMAIL]</span></p>
+    <nav class="second" aria-label="Small print"><a href="privacy.html">Privacy and terms</a></nav>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
